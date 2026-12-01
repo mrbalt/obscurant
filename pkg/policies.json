@@ -47,12 +47,6 @@
         "Locked": true
       }
     },
-    "InstallAddonsPermission": {
-      "Default": false,
-      "Allow": [
-        "https://addons.mozilla.org"
-      ]
-    },
     "Permissions": {
       "Location": {
         "BlockNewRequests": true,
